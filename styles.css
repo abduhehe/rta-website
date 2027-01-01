@@ -1,13 +1,13 @@
 :root {
-  --bg: #F2F6D0;
-  --surface: #D0E1D4;
-  --surface-alt: #D0E1D4;
-  --text: #735C43;
-  --muted: #735C43;
-  --border: #735C43;
-  --primary: #71697A;
-  --primary-hover: #5a5463;
-  --accent: #A67B61;
+  --bg: #EBF5EE;
+  --surface: #BFA89E;
+  --surface-alt: #BFA89E;
+  --text: #5E524A;
+  --muted: #5E524A;
+  --border: #5E524A;
+  --primary: #283044;
+  --primary-hover: #1e2433;
+  --accent: #437696;
   --radius: 12px;
   --max-w: 1080px;
 }
@@ -65,7 +65,7 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(208, 225, 212, 0.92);
+  background: rgba(191, 168, 158, 0.92);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
 }
