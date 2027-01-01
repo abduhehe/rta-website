@@ -1,13 +1,13 @@
 :root {
-  --bg: #FFEECF;
-  --surface: #FFF9F0;
-  --surface-alt: #FFF9F0;
-  --text: #2B59C3;
-  --muted: #2B59C3;
-  --border: #2B59C3;
-  --primary: #253C78;
-  --primary-hover: #1a2a55;
-  --accent: #D36582;
+  --bg: #F2F6D0;
+  --surface: #D0E1D4;
+  --surface-alt: #D0E1D4;
+  --text: #735C43;
+  --muted: #735C43;
+  --border: #735C43;
+  --primary: #71697A;
+  --primary-hover: #5a5463;
+  --accent: #A67B61;
   --radius: 12px;
   --max-w: 1080px;
 }
@@ -48,6 +48,7 @@ a:hover {
   position: absolute;
   left: -9999px;
 }
+
 .skip-link:focus {
   position: fixed;
   left: 1rem;
@@ -64,7 +65,7 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(255, 249, 240, 0.92);
+  background: rgba(208, 225, 212, 0.92);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
 }
@@ -169,6 +170,7 @@ h1 {
   background: var(--primary);
   color: #fff;
 }
+
 .btn-primary:hover {
   background: var(--primary-hover);
   text-decoration: none;
@@ -179,6 +181,7 @@ h1 {
   color: var(--primary);
   border-color: var(--border);
 }
+
 .btn-secondary:hover {
   background: var(--surface-alt);
   text-decoration: none;
